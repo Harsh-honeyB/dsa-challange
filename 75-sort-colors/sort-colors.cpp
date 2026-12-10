@@ -4,31 +4,23 @@ public:
     {
         int n = nums.size();
 
-        int i = 0;
-        int j = 0;
-        int k = n-1;
-
-        while(j<=k)
+        for(int i = 0; i<n-1; i++)
         {
-            if(nums[j] == 1) j++;
-            else if(nums[j] == 2)
+            bool flag = false;
+            for(int j = 0; j<n-i-1; j++)
             {
-                swap(nums[j], nums[k]);
-                k--;
+                if(nums[j] > nums[j+1])
+                {
+                    swap(nums[j], nums[j+1]);
+                    flag = true;
+                }
             }
-            
-            else 
+            if(!flag)
             {
-                swap(nums[j], nums[i]);
-                i++;
-                j++;
+                break;
             }
+        }   
 
-           
-
-
-            
-        }
         
     }
 };
