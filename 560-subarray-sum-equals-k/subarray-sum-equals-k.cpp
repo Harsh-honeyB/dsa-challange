@@ -4,7 +4,7 @@ public:
     {
         int n = nums.size();
         
-        int maxl = 0;
+        int count = 0;
         
         for(int i = 0; i<n; i++)
         {
@@ -14,7 +14,7 @@ public:
                 sum+=nums[j];
                 if(sum == k)
                 {
-                    maxl++;
+                    count++;
                    
                 }
                 
@@ -22,7 +22,7 @@ public:
             
         }
         
-        return maxl;
+        return count;
         
     }
 };
